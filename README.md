@@ -1,16 +1,38 @@
-## Hi there 👋
+# Vinicius Silvestre Vieira
 
-<!--
-**L05t9/L05t9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Desenvolvedor em evolução** · Explorando tecnologia, programação e novas ideias.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Construindo projetos e aprendendo na prática
+- Interesse em desenvolvimento de software e servidores
+- Sempre aberto a compartilhar conhecimento e colaborar
+
+## Projetos em destaque
+
+| Projeto | Sobre |
+|---|---|
+| [Servidor-1](https://github.com/L05t9/Servidor-1) | Primeiro projeto para experimentação com servidores |
+| [desktop-tutorial](https://github.com/L05t9/desktop-tutorial) | Tutorial prático de GitHub Desktop |
+
+## Estatísticas
+
+<div align="center">
+
+![Estatísticas do GitHub](https://github-readme-stats.vercel.app/api?username=L05t9&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=L05t9&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+## Contato
+
+- GitHub: [@L05t9](https://github.com/L05t9)
+
+---
+
+<div align="center">
+
+> “Aprender, construir e evoluir — um projeto de cada vez.”
+
+</div>
